@@ -28,4 +28,4 @@ By increasing accumulation during periods of high fear and scaling back when gre
 Ready to optimize your crypto accumulation strategy? Get the latest version and start automating your trades today.
 
 👉 **[Download Latest Release from Releases](../../releases)**
-            
+             
